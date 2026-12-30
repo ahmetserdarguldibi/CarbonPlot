@@ -1,0 +1,8 @@
+# Local builds and GitHub Actions both use this version, so a new Rust release cannot break
+# unchanged code. Rust 1.101.0 crashes while
+# compiling numpy on Windows. Raise it deliberately and run `python tools/check.py` afterwards.
+[toolchain]
+channel = "1.99.1"
+profile = "minimal"
+components = ["clippy", "rustfmt"]
+targets = ["wasm32-unknown-unknown"]

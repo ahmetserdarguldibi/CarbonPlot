@@ -1,6 +1,6 @@
 # Contributing to CarbonPlot
 
-Use stable Rust with rustfmt and Clippy. Run commands at the workspace root. The Python adapter needs a compatible CPython installation.
+`rust-toolchain.toml` selects the Rust version. Before pushing, run `python tools/check.py`. It runs the main GitHub checks on a clean copy of the last commit. Run commands at the workspace root. The Python adapter needs a compatible CPython installation.
 
 ```sh
 cargo fmt --all -- --check
